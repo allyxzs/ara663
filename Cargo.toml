@@ -1,0 +1,18 @@
+[package]
+name = "ara663"
+version = "1.0.0"
+edition = "2021"
+description = "ARA 663 Calendário Editorial Automático — pautas por canal, cadência, conflitos, lacunas e encaixes, local e sem crates externas"
+license = "MIT"
+
+[lib]
+name = "ara663"
+path = "src/lib.rs"
+
+[[bin]]
+name = "ara663"
+path = "src/main.rs"
+
+[profile.release]
+opt-level = 3
+debug = false
