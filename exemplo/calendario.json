@@ -1,0 +1,29 @@
+{
+  "referencia": "2026-01-05",
+  "horizonte_dias": 14,
+  "canais": [
+    {"nome": "blog", "cadencia_semana": 2, "horario": "09:00", "duracao_min": 60},
+    {"nome": "instagram", "cadencia_semana": 3, "horario": "18:00", "duracao_min": 30},
+    {"nome": "newsletter", "cadencia_semana": 1, "horario": "07:30", "duracao_min": 45},
+    {"nome": "youtube", "cadencia_semana": 1, "horario": "19:00", "duracao_min": 90}
+  ],
+  "pautas": [
+    {"id": "b1", "titulo": "Guia de calendários vivos", "canal": "blog", "data": "2026-01-05", "hora": "09:00"},
+    {"id": "b2", "titulo": "Como planejar o mês em uma folha", "canal": "blog", "data": "2026-01-07", "hora": "09:00"},
+    {"id": "b3", "titulo": "Errata: datas que se repetem", "canal": "blog", "data": "2026-01-07", "hora": "09:30"},
+    {"id": "b4", "titulo": "Bastidores da redação", "canal": "blog"},
+    {"id": "b5", "titulo": "Retrospectiva da quinzena", "canal": "blog", "data": "2026-01-12", "hora": "09:00"},
+    {"id": "i1", "titulo": "Foto da folha do dia", "canal": "instagram", "data": "2026-01-05", "hora": "18:00"},
+    {"id": "i2", "titulo": "Carrossel: cadência sem culpa", "canal": "instagram", "data": "2026-01-07", "hora": "18:00"},
+    {"id": "i3", "titulo": "Reels: destacando a semana", "canal": "instagram", "data": "2026-01-09", "hora": "18:00"},
+    {"id": "i4", "titulo": "Stories do bastidor", "canal": "instagram", "data": "2026-01-09", "hora": "18:00"},
+    {"id": "i5", "titulo": "Enquete de temas", "canal": "instagram", "data": "2026-01-13", "hora": "18:00"},
+    {"id": "i6", "titulo": "Reels do arquivo", "canal": "instagram"},
+    {"id": "i7", "titulo": "Carrossel de dicas rápidas", "canal": "instagram"},
+    {"id": "n1", "titulo": "Edição 42: o calendário vivo", "canal": "newsletter", "data": "2026-01-06", "hora": "07:30"},
+    {"id": "n2", "titulo": "Edição especial de janeiro", "canal": "newsletter"},
+    {"id": "y1", "titulo": "Vídeo: montando a parede editorial", "canal": "youtube", "data": "2026-01-08", "hora": "19:00"},
+    {"id": "y2", "titulo": "Live de perguntas do mês", "canal": "youtube", "data": "2026-01-15", "hora": "19:00"},
+    {"id": "y3", "titulo": "Shorts: um dia em 40 segundos", "canal": "youtube"}
+  ]
+}
